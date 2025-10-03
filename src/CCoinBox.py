@@ -8,8 +8,8 @@ class CCoinBox:
 
     def ajouter_25c(self):
         self.monnaie_courante = self.monnaie_courante + 1
-        if self.monnaie_courante > 1:
-            self.vente_permise = True
+        if self.monnaie_courante >= 1:
+            self.vente_permise = False
         print("Une pièce a été ajoutée")
 
     def vente(self):
